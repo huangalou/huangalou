@@ -22,13 +22,26 @@ Currently focused on **SIEM modernization and AI-assisted security operations**:
 
 Vendor certifications span **three brand eras of the same product line — ArcSight (HP) → Micro Focus → OpenText** (click any certificate to view full size):
 
-| [<img src="assets/certs/arcsight-coe-channel-sales.png" width="200" alt="ArcSight Certification of Excellence">](assets/certs/arcsight-coe-channel-sales.png) | [<img src="assets/certs/hp-esu-arcsight-esm-admin-2014.png" width="200" alt="HP ESU ArcSight ESM Advanced Administration">](assets/certs/hp-esu-arcsight-esm-admin-2014.png) | [<img src="assets/certs/mf-cse-arcsight-esm-analyst-2018.png" width="200" alt="Micro Focus CSE ArcSight ESM Advanced Analyst">](assets/certs/mf-cse-arcsight-esm-analyst-2018.png) | [<img src="assets/certs/mf-apj-bootcamp-2018.png" width="200" alt="Micro Focus APJ Technical Bootcamp">](assets/certs/mf-apj-bootcamp-2018.png) |
-|:---:|:---:|:---:|:---:|
-| ArcSight CoE — Channel Sales<br>(2012) | HP ESU — ESM Advanced Admin<br>(2014) | **MF CSE — ESM Advanced Analyst v6.11**<br>(2018) | MF APJ Bootcamp — ESM / ADP / Investigate<br>(2018) |
-| [<img src="assets/certs/splunk-cloud-certified-admin-2026.png" width="200" alt="Splunk Cloud Certified Admin">](assets/certs/splunk-cloud-certified-admin-2026.png) | [<img src="assets/certs/splunk-core-certified-power-user-2026.png" width="200" alt="Splunk Core Certified Power User">](assets/certs/splunk-core-certified-power-user-2026.png) | [<img src="assets/certs/splunk-accredited-technical-selling-foundations-2026.png" width="200" alt="Splunk Accredited Technical Selling Foundations (Partner)">](assets/certs/splunk-accredited-technical-selling-foundations-2026.png) | [<img src="assets/certs/splunk-accredited-msp-2026.png" width="200" alt="Splunk Accredited Managed Service Provider">](assets/certs/splunk-accredited-msp-2026.png) |
-| **Splunk Cloud Certified Admin**<br>(2026) | **Splunk Core Certified Power User**<br>(2026) | **Splunk Accredited Technical Selling Foundations**<br>(2026) | **Splunk Accredited Managed Service Provider**<br>(2026) |
-| [<img src="assets/certs/splunk-accredited-se1-2020.png" width="200" alt="Splunk Accredited Sales Engineer I">](assets/certs/splunk-accredited-se1-2020.png) | [<img src="assets/certs/bsi-iso27001-lead-auditor-2013.png" width="200" alt="BSI ISO/IEC 27001 Lead Auditor Training">](assets/certs/bsi-iso27001-lead-auditor-2013.png) | [<img src="assets/certs/rhce-2004.png" width="200" alt="Red Hat Certified Engineer">](assets/certs/rhce-2004.png) | [<img src="assets/certs/rhcva-2011.png" width="200" alt="Red Hat Certified Virtualization Administrator">](assets/certs/rhcva-2011.png) |
-| **Splunk Accredited SE I**<br>(2020) | **ISO/IEC 27001 Lead Auditor Training** — BSI<br>(2013) | **RHCE** — RHEL 3<br>(2004) | **RHCVA** — EX318<br>(2011) |
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%"><a href="assets/certs/arcsight-coe-channel-sales.png"><img src="assets/certs/arcsight-coe-channel-sales.png" width="200" alt="ArcSight Certification of Excellence"></a><br>ArcSight CoE — Channel Sales<br>(2012)</td>
+    <td align="center" valign="top" width="25%"><a href="assets/certs/hp-esu-arcsight-esm-admin-2014.png"><img src="assets/certs/hp-esu-arcsight-esm-admin-2014.png" width="200" alt="HP ESU ArcSight ESM Advanced Administration"></a><br>HP ESU — ESM Advanced Admin<br>(2014)</td>
+    <td align="center" valign="top" width="25%"><a href="assets/certs/mf-cse-arcsight-esm-analyst-2018.png"><img src="assets/certs/mf-cse-arcsight-esm-analyst-2018.png" width="200" alt="Micro Focus CSE ArcSight ESM Advanced Analyst"></a><br><b>MF CSE — ESM Advanced Analyst v6.11</b><br>(2018)</td>
+    <td align="center" valign="top" width="25%"><a href="assets/certs/mf-apj-bootcamp-2018.png"><img src="assets/certs/mf-apj-bootcamp-2018.png" width="200" alt="Micro Focus APJ Technical Bootcamp"></a><br>MF APJ Bootcamp — ESM / ADP / Investigate<br>(2018)</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="25%"><a href="assets/certs/splunk-cloud-certified-admin-2026.png"><img src="assets/certs/splunk-cloud-certified-admin-2026.png" width="200" alt="Splunk Cloud Certified Admin"></a><br><b>Splunk Cloud Certified Admin</b><br>(2026)</td>
+    <td align="center" valign="top" width="25%"><a href="assets/certs/splunk-core-certified-power-user-2026.png"><img src="assets/certs/splunk-core-certified-power-user-2026.png" width="200" alt="Splunk Core Certified Power User"></a><br><b>Splunk Core Certified Power User</b><br>(2026)</td>
+    <td align="center" valign="top" width="25%"><a href="assets/certs/splunk-accredited-technical-selling-foundations-2026.png"><img src="assets/certs/splunk-accredited-technical-selling-foundations-2026.png" width="200" alt="Splunk Accredited Technical Selling Foundations (Partner)"></a><br><b>Splunk Accredited Technical Selling Foundations</b><br>(2026)</td>
+    <td align="center" valign="top" width="25%"><a href="assets/certs/splunk-accredited-msp-2026.png"><img src="assets/certs/splunk-accredited-msp-2026.png" width="200" alt="Splunk Accredited Managed Service Provider"></a><br><b>Splunk Accredited Managed Service Provider</b><br>(2026)</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="25%"><a href="assets/certs/splunk-accredited-se1-2020.png"><img src="assets/certs/splunk-accredited-se1-2020.png" width="200" alt="Splunk Accredited Sales Engineer I"></a><br><b>Splunk Accredited SE I</b><br>(2020)</td>
+    <td align="center" valign="top" width="25%"><a href="assets/certs/bsi-iso27001-lead-auditor-2013.png"><img src="assets/certs/bsi-iso27001-lead-auditor-2013.png" width="200" alt="BSI ISO/IEC 27001 Lead Auditor Training"></a><br><b>ISO/IEC 27001 Lead Auditor Training</b> — BSI<br>(2013)</td>
+    <td align="center" valign="top" width="25%"><a href="assets/certs/rhce-2004.png"><img src="assets/certs/rhce-2004.png" width="200" alt="Red Hat Certified Engineer"></a><br><b>RHCE</b> — RHEL 3<br>(2004)</td>
+    <td align="center" valign="top" width="25%"><a href="assets/certs/rhcva-2011.png"><img src="assets/certs/rhcva-2011.png" width="200" alt="Red Hat Certified Virtualization Administrator"></a><br><b>RHCVA</b> — EX318<br>(2011)</td>
+  </tr>
+</table>
 
 - **Micro Focus Certified Software Expert — ArcSight ESM Advanced Analyst v6.11** (2018)
 - Micro Focus APJ Technical Bootcamp — ArcSight ESM / ADP / Investigate (Bangkok, 2018)
